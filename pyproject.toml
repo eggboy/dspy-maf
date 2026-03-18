@@ -1,0 +1,15 @@
+[project]
+name = "maf-dspy"
+version = "0.1.0"
+description = "Hands-on Workshop: Using Production-Grade AI Agents with DSPy and Microsoft Agent Framework"
+requires-python = ">=3.12"
+dependencies = [
+    "dspy>=3.1.0",
+    "agent-framework[azure]>=1.0.0rc4",
+    "python-dotenv>=1.1.0",
+    "jupyter>=1.1.1",
+    "ipykernel>=6.29.0",
+]
+
+[tool.uv]
+prerelease = "allow"
